@@ -1,0 +1,12 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["EFXD3LSJP8.com.bluefulmar.tvtracker"],
+        "components": [
+          { "/": "/show/*", "comment": "Shows shared from What To Watch" }
+        ]
+      }
+    ]
+  }
+}
